@@ -20,6 +20,9 @@
 
 Rexeb is a modern, high-performance CLI written in Rust that converts Debian (`.deb`) and RPM (`.rpm`) packages — or integrates AppImages — into Arch Linux packages (`.pkg.tar.zst`). It's a faster, more reliable alternative to debtap — with intelligent dependency mapping, AUR-assisted fallback, parallel processing, watermark tracking, and AUR publishing. Built for real hardware: great performance on dual-core / i3 / i5 and 2 GB RAM with low-RAM safety caps.
 
+A small update
+We'll soon bring an advanced solution that will solve your anxiety about recent aur attacks (if I give a hint, kinda like self-aur). We currently busy with life so the first non-beta release will keep being delayed. But we are open for new contributors
+
 ## Features
 
 - 🚀 **Fast conversion** — rayon-powered parallelism with automatic caps for low-end CPUs and 2 GB RAM safety
@@ -224,7 +227,7 @@ GPL-3.0-only — see [LICENSE](LICENSE).
 
 - Issues: [GitHub Issues](https://github.com/OnionOrbit/rexeb/issues)
 - Discussions: [GitHub Discussions](https://github.com/OnionOrbit/rexeb/discussions)
-
+Each Star inspire us to maintain this project. 
 ---
 
 **Made with ❤️ for the Arch Linux community**
